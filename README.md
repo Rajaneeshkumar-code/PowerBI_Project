@@ -6,8 +6,8 @@ This folder contains two Power BI projects built to turn operational and app-mar
 
 | Project | Focus | Power BI file | Analysis report |
 |---|---|---|---|
-| [Hospital Administration Analysis](#1-hospital-administration-analysis) | Explore hospital administration data through dashboard views, summary metrics, and visual comparisons. | [`Hospital Administration Analysis.pbix`](./Hospital%20Administration%20Analysis.pbix) | [`Hospital Administration Analysis Report.pdf`](./Hospital%20Administration%20Analysis%20Report.pdf) |
-| [Google Play Store Data Analysis](#2-google-play-store-data-analysis) | Examine app-store characteristics and performance, including categories, ratings, installs, reviews, and pricing. | [`Googleplaystore.pbix`](./Googleplaystore.pbix) | [`Google_Play_Store_Business_Insights_Report.pdf`](./Google_Play_Store_Business_Insights_Report.pdf) |
+| [Hospital Administration Analysis](#1-hospital-administration-analysis) | Explore hospital administration data through dashboard views, summary metrics, and visual comparisons. | [`Hospital Administration Analysis.pbix`](./Hospital_Administration_Analysis/Hospital%20Administration%20Analysis.pbix) | [`Hospital Administration Analysis Report.pdf`](./Hospital_Administration_Analysis/Hospital%20Administration%20Analysis%20Report.pdf) |
+| [Google Play Store Data Analysis](#2-google-play-store-data-analysis) | Examine app-store characteristics and performance, including categories, ratings, installs, reviews, and pricing. | [`Googleplaystore.pbix`](./GooglePlayStoreAnalysis/Googleplaystore.pbix) | [`Google_Play_Store_Business_Insights_Report.pdf`](./GooglePlayStoreAnalysis/Google_Play_Store_Business_Insights_Report.pdf) |
 
 ## 1. Hospital Administration Analysis
 
@@ -17,18 +17,18 @@ The hospital project presents an administrative view of the available hospital d
 
 ### Files
 
-- **Interactive report:** [`Hospital Administration Analysis.pbix`](./Hospital%20Administration%20Analysis.pbix)
-- **Written report:** [`Hospital Administration Analysis Report.pdf`](./Hospital%20Administration%20Analysis%20Report.pdf)
+- **Interactive report:** [`Hospital Administration Analysis.pbix`](./Hospital_Administration_Analysis/Hospital%20Administration%20Analysis.pbix)
+- **Written report:** [`Hospital Administration Analysis Report.pdf`](./Hospital_Administration_Analysis/Hospital%20Administration%20Analysis%20Report.pdf)
 - **Dashboard screenshots:**
-  - [`Dashboard_Hospital_Administration.png`](./Hospital_Administration_Screenshot/Dashboard_Hospital_Administration.png) — basic dashboard
-  - [`Medium_HA_Dashboard.png`](./Hospital_Administration_Screenshot/Medium_HA_Dashboard.png) — medium dashboard
-  - [`Advance_Dashboard_HA.png`](./Hospital_Administration_Screenshot/Advance_Dashboard_HA.png) — advanced dashboard
+  - [`Dashboard_Hospital_Administration.png`](./Hospital_Administration_Analysis/Hospital_Administration_Snapshot_Dashboard/Dashboard_Hospital_Administration.png) — basic dashboard
+  - [`Medium_HA_Dashboard.png`](./Hospital_Administration_Analysis/Hospital_Administration_Snapshot_Dashboard/Medium_HA_Dashboard.png) — medium dashboard
+  - [`Advance_Dashboard_HA.png`](./Hospital_Administration_Analysis/Hospital_Administration_Snapshot_Dashboard/Advance_Dashboard_HA.png) — advanced dashboard
 
 ### Screenshots
 
 | Basic dashboard | Medium dashboard | Advanced dashboard |
 |---|---|---|
-| ![Hospital administration basic dashboard](./Hospital_Administration_Screenshot/Dashboard_Hospital_Administration.png) | ![Hospital administration medium dashboard](./Hospital_Administration_Screenshot/Medium_HA_Dashboard.png) | ![Hospital administration advanced dashboard](./Hospital_Administration_Screenshot/Advance_Dashboard_HA.png) |
+| ![Hospital administration basic dashboard](./Hospital_Administration_Analysis/Hospital_Administration_Snapshot_Dashboard/Dashboard_Hospital_Administration.png) | ![Hospital administration medium dashboard](./Hospital_Administration_Analysis/Hospital_Administration_Snapshot_Dashboard/Medium_HA_Dashboard.png) | ![Hospital administration advanced dashboard](./Hospital_Administration_Analysis/Hospital_Administration_Snapshot_Dashboard/Advance_Dashboard_HA.png) |
 
 ## 2. Google Play Store Data Analysis
 
@@ -38,18 +38,18 @@ The Google Play Store project explores app-marketplace data and presents busines
 
 ### Files
 
-- **Interactive report:** [`Googleplaystore.pbix`](./Googleplaystore.pbix)
-- **Written report:** [`Google_Play_Store_Business_Insights_Report.pdf`](./Google_Play_Store_Business_Insights_Report.pdf)
+- **Interactive report:** [`Googleplaystore.pbix`](./GooglePlayStoreAnalysis/Googleplaystore.pbix)
+- **Written report:** [`Google_Play_Store_Business_Insights_Report.pdf`](./GooglePlayStoreAnalysis/Google_Play_Store_Business_Insights_Report.pdf)
 - **Dashboard screenshots:**
-  - [`PowerBI_DashBoard.png`](./Screenshot_Dashboard/PowerBI_DashBoard.png) — basic dashboard
-  - [`MediumPowerBIDashboard.png`](./Screenshot_Dashboard/MediumPowerBIDashboard.png) — medium dashboard
-  - [`Advanced_Dashboard.png`](./Screenshot_Dashboard/Advanced_Dashboard.png) — advanced dashboard
+  - [`BasicPowerBI_DashBoard.png`](./GooglePlayStoreAnalysis/Google%20_Play%20Store_Dashboard_Snapshot/BasicPowerBI_DashBoard.png) — basic dashboard
+  - [`MediumPowerBIDashboard.png`](./GooglePlayStoreAnalysis/Google%20_Play%20Store_Dashboard_Snapshot/MediumPowerBIDashboard.png) — medium dashboard
+  - [`Advanced_Dashboard.png`](./GooglePlayStoreAnalysis/Google%20_Play%20Store_Dashboard_Snapshot/Advanced_Dashboard.png) — advanced dashboard
 
 ### Screenshots
 
 | Basic dashboard | Medium dashboard | Advanced dashboard |
 |---|---|---|
-| ![Google Play Store basic dashboard](./Screenshot_Dashboard/PowerBI_DashBoard.png) | ![Google Play Store medium dashboard](./Screenshot_Dashboard/MediumPowerBIDashboard.png) | ![Google Play Store advanced dashboard](./Screenshot_Dashboard/Advanced_Dashboard.png) |
+| ![Google Play Store basic dashboard](./GooglePlayStoreAnalysis/Google%20_Play%20Store_Dashboard_Snapshot/BasicPowerBI_DashBoard.png) | ![Google Play Store medium dashboard](./GooglePlayStoreAnalysis/Google%20_Play%20Store_Dashboard_Snapshot/MediumPowerBIDashboard.png) | ![Google Play Store advanced dashboard](./GooglePlayStoreAnalysis/Google%20_Play%20Store_Dashboard_Snapshot/Advanced_Dashboard.png) |
 
 ## Open and explore
 
@@ -61,18 +61,20 @@ The Google Play Store project explores app-marketplace data and presents busines
 ## Folder contents
 
 ```text
-PowerBI_project/
-├── Google_Play_Store_Business_Insights_Report.pdf
-├── Googleplaystore.pbix
-├── Hospital Administration Analysis Report.pdf
-├── Hospital Administration Analysis.pbix
-├── Hospital_Administration_Screenshot/
-│   ├── Advance_Dashboard_HA.png
-│   ├── Dashboard_Hospital_Administration.png
-│   └── Medium_HA_Dashboard.png
-├── Screenshot_Dashboard/
-│   ├── Advanced_Dashboard.png
-│   ├── MediumPowerBIDashboard.png
-│   └── PowerBI_DashBoard.png
+PowerBI_Project/
+├── GooglePlayStoreAnalysis/
+│   ├── Google _Play Store_Dashboard_Snapshot/
+│   │   ├── Advanced_Dashboard.png
+│   │   ├── BasicPowerBI_DashBoard.png
+│   │   └── MediumPowerBIDashboard.png
+│   ├── Google_Play_Store_Business_Insights_Report.pdf
+│   └── Googleplaystore.pbix
+├── Hospital_Administration_Analysis/
+│   ├── Hospital_Administration_Snapshot_Dashboard/
+│   │   ├── Advance_Dashboard_HA.png
+│   │   ├── Dashboard_Hospital_Administration.png
+│   │   └── Medium_HA_Dashboard.png
+│   ├── Hospital Administration Analysis Report.pdf
+│   └── Hospital Administration Analysis.pbix
 └── README.md
 ```
